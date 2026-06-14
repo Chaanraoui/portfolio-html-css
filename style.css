@@ -1,0 +1,202 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+    color: rgb(128, 136, 143);
+}
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+/*header*/
+
+header{
+    background-color: rgb(15, 21, 28);
+    color: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.container a{
+    color: white;
+    text-decoration: none;
+}
+.container .logo:hover{
+    color: rgb(0, 140, 255);
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 1rem;
+    font-weight: bold;
+}
+nav a:hover{
+    color: rgb(0, 140, 255);
+    font-size: 1rem;
+}
+.container nav .active{
+    color: rgb(0, 140, 255);
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+/*main*/
+
+/*accueil*/
+.accueil{
+    background: linear-gradient(to top, rgb(87, 122, 227), rgb(41, 60, 230));
+    color: aliceblue;
+    padding: 100px 0;
+    text-align: center;
+}
+.accueil h2{
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+}
+.accueil h2 span{
+    color: darkkhaki;
+}
+.accueil p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+.accuei_content .btn{
+    display: inline-block;
+    background: white;
+    color: rgb(0, 140, 255);
+    padding: 16px 20px;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+.btn:hover{
+    transform: scale(1.1);
+}
+
+/*apropos*/
+.apropos{
+    background-color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.apropos h2{
+    font-size: 2.1rem;
+    color: #222;
+    margin-bottom: 20px;
+}
+.apropos p{
+    color: rgb(128, 136, 143);
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 20px;
+}
+
+hr{
+    width: 80px;
+    height: 4px;
+    background-color: rgb(0, 140, 255);
+    border: none;
+    margin: 0 auto  20px;  
+}
+
+/*projets*/
+
+.projets{
+    background-color: rgba(228, 230, 222, 0.602);
+    text-align: center;
+    padding: 80px 20px;
+}
+.projets h2{
+    font-size: 2.1rem;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.projets_grids{
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.grid{
+    color: rgb(128, 136, 143);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+
+}
+.grid:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+}
+.grid a{
+    color: rgb(128, 136, 143);
+}
+.grid{
+    width: 200px;
+    background-color: white;
+    padding: 40px 20px;
+}
+.grid h3{
+    color: black;
+    padding-bottom: 10px;
+}
+
+/*contact*/
+
+.contact{
+    background-color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.contact h2{
+    font-size: 2.1rem;
+    color: #222;
+    margin-bottom: 20px;
+}
+.contact p{
+    color: rgb(128, 136, 143);
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 20px;
+}
+.contact a{
+    color: rgb(115, 16, 51);
+    font-size: 18px;
+    line-height: 30px;
+    margin-top: 20px;
+}
+/*footer*/
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    width: auto;
+    height: 50px;
+    padding: 20px 40px;
+}
